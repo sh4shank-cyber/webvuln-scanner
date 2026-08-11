@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Scan output artifacts
+scan_*.json
+scan_*.html
+*.db
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Test cache
+.pytest_cache/
